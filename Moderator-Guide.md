@@ -44,7 +44,7 @@ The default bless length is 1 hour.
 
 ## Muting
 
-For muting to work, the admin has to configure a mute role correctly (see [Server Configuration Guide](Server Configuration Guide) on how to do this).
+For muting to work, the admin has to configure a mute role correctly (see [Server Configuration Guide](Server-Configuration-Guide) on how to do this).
 
 Muted users cannot send messages to discord. You can mute users with the ```.mute``` command, and they will be automatically unmuted after the configured amount of time.
 
