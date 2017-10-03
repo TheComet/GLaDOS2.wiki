@@ -13,6 +13,7 @@ You can get admin help at any time with the command
 .adminhelp
 ```
 
+*NOTE: Requires bot.help.Help to be loaded*
 
 ## Command Prefix
 
@@ -23,6 +24,8 @@ Sometimes you might have multiple bots and they end up conflicting with each oth
 .prefix !
 ```
 This will cause all future commands on your server to start with !, e.g. ```!help```
+
+*NOTE: Requires bot.prefix.Prefix to be loaded*
 
 
 ## Moderators
@@ -36,6 +39,8 @@ Admins can assign or remove moderator status to/from anyone with the commands
 .mod <user> [user...]
 .unmod <user> [user...]
 ```
+
+*NOTE: Requires bot.permissions.Permissions to be loaded*
 
 ## Blacklisting modules
 
@@ -53,6 +58,7 @@ For example, if you don't want hugs on your server, you can disable the hug modu
 .moduleblack general.hug.Hug
 ```
 
+*NOTE: Requires bot.modulemanager.ModuleManager to be loaded*
 
 ## Anti-spam / Muting
 
@@ -80,6 +86,8 @@ If you want to disable anti-spam, you can type
 .muterole none
 ```
 
+*NOTE: Requires bot.mute.Mute to be loaded*
+
 ## Join/Leave messages
 
 You can have the bot say something whenever a new user joins your server or whenever a user leaves your server. The commands for this are:
@@ -98,6 +106,8 @@ To remove these messages again, you can use:
 .rmjoin <channel name>
 .rmleave <channel name>
 ```
+
+*NOTE: Requires bot.joinleave.JoinLeave to be loaded*
 
 ## Announcements
 
@@ -120,3 +130,4 @@ This example causes the bot to say "meme" every 2 hours:
 .addannouncement 2 meme
 ```
 
+*NOTE: Requires bot.announcements.Announcements to be loaded*
