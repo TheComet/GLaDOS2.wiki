@@ -2,6 +2,15 @@
 
 *This guide is intended for bot moderators*
 
+## Help
+
+You can get help at any time by typing
+```
+.modhelp
+```
+
+*NOTE: Requires bot.help.Help to be loaded*
+
 ## User states
 
 As of this writing, there are 3 states a user can be in.
