@@ -107,6 +107,12 @@ To remove these messages again, you can use:
 .rmleave <channel name>
 ```
 
+To list the currently configured join/leave messages, use:
+```
+.lsjoin
+.lsleave
+```
+
 *NOTE: Requires bot.joinleave.JoinLeave to be loaded*
 
 ## Announcements
