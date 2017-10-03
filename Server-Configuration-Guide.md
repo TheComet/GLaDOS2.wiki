@@ -99,3 +99,24 @@ To remove these messages again, you can use:
 .rmleave <channel name>
 ```
 
+## Announcements
+
+It's possible to have the bot say something at a specific date, or repeatedly say something every X number of hours.
+
+The commands:
+```
+.addannouncement <date|hours> <message>
+.modifyannouncement <ID> <date|hours|message>
+.rmannouncement <ID>
+```
+
+This example causes the message "I was born 50 years ago!" to be sent by the bot at 19:20 on the 28th May, 2040:
+```
+.addannouncement 2040-05-28 19:20 I was born 50 years ago!
+```
+
+This example causes the bot to say "meme" every 2 hours:
+```
+.addannouncement 2 meme
+```
+
