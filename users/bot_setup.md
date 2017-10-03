@@ -42,7 +42,7 @@ This is the default character to use for commands. The default prefix is the per
 
 ```json
 "command prefix": {
-  "default". "."
+  "default": "."
 }
 ```
 
